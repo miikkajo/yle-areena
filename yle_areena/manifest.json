@@ -1,0 +1,18 @@
+{
+  "type": "music",
+  "domain": "yle_areena",
+  "stage": "beta",
+  "name": "Yle Areena",
+  "description": "Listen to live radio and podcasts from Yle Areena, the Finnish public broadcaster.",
+  "codeowners": [
+    "@miikkajo"
+  ],
+  "provides": [
+    "radio",
+    "podcast"
+  ],
+  "requirements": [],
+  "documentation": "https://github.com/miikkajo/yle-areena#readme",
+  "multi_instance": false,
+  "icon": "podcast"
+}

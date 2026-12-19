@@ -1,0 +1,28 @@
+{
+  "config_entries": {
+    "language": {
+      "label": "Content language",
+      "description": "Language of the Yle Areena podcast catalog and the radio programme information.",
+      "options": {
+        "fi": "Finnish",
+        "sv": "Swedish"
+      }
+    }
+  },
+  "media": {
+    "folder": {
+      "library": {
+        "name": "Library"
+      },
+      "live_radio": {
+        "name": "Live radio"
+      },
+      "load_more": {
+        "name": "Load more"
+      }
+    }
+  },
+  "manifest": {
+    "description": "Listen to live radio and podcasts from Yle Areena, the Finnish public broadcaster."
+  }
+}
